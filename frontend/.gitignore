@@ -1,0 +1,20 @@
+.env
+.env.local
+.env.*.local
+# angular
+node_modules/
+dist/
+.angular/
+npm-debug.log*
+yarn-error.log*
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+# misc
+.git/
+package-lock.json
+yarn.lock
